@@ -196,13 +196,8 @@ lib/
 ## 🎥 Tanıtım Videosu
 
 YouTube Video Linki:  
-👉 BURAYA_YOUTUBE_VIDEO_LINKI_EKLENECEK
+https://youtu.be/RoC4kx4Djbc
 
-Videoda:
-- WORTH’un tek ekranlı kelime öğrenme yaklaşımı  
-- Veritabanı işlemleri (ekleme, silme, listeleme)  
-- Oyunlar ve istatistik ekranı  
 
-detaylı olarak anlatılmaktadır.
 
 
